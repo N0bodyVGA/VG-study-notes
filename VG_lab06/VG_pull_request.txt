@@ -1,0 +1,19 @@
+The following changes since commit e85a96aeabb4c71f6703bc636b9a21aa153b6bbe:
+
+  VG N0bodyVGA Start field notes guide (2026-12-03 17:06:33 +0100)
+
+are available in the Git repository at:
+
+  git://127.0.0.1:19418/VG-N0bodyVGA-field-notes-fork.git vg-n0bodyvga/add-source-checklist
+
+for you to fetch changes up to 7d25407b7e2e36a382a9609411e903bcd7bc1a09:
+
+  VG N0bodyVGA Add source verification checklist (2026-12-03 17:06:35 +0100)
+
+----------------------------------------------------------------
+VG Lab Contributor (1):
+      VG N0bodyVGA Add source verification checklist
+
+ VG_source_checklist.md | 4 ++++
+ 1 file changed, 4 insertions(+)
+ create mode 100644 VG_source_checklist.md
